@@ -47,7 +47,7 @@ brew install transmission
 brew install gitup --cask
 brew install tunnelblick
 brew install keybase
-brew install logi-options-plus
+brew install --cask openlogi
 
 # https://docs.brew.sh/Shell-Completion#configuring-completions-in-zsh
 chmod -R go-w "$(brew --prefix)/share"
