@@ -1,1 +1,1 @@
-../../AGENTS.md
+../../../pi/.pi/agent/AGENTS.md
