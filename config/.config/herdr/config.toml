@@ -1,3 +1,4 @@
+onboarding = false
 [theme]
 name = "tokyo-night"
 auto_switch = false
@@ -10,6 +11,8 @@ split_horizontal = "prefix+double_quote"
 [ui]
 prompt_new_tab_name = false
 
+show_agent_labels_on_pane_borders = true
+agent_panel_sort = "spaces"
 [ui.toast]
 delivery = "terminal"
 delay_seconds = 1
